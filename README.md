@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-203%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-204%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 204 — Track remote branch
+`Advanced Git` · 2026-12-02
+
+```bash
+git checkout --track origin/feature/login
+```
+
+> Create a local branch that tracks a remote branch.
+
+---
 ### Day 203 — Show all remote branches
 `Advanced Git` · 2026-11-30
 
