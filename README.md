@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-205%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-206%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 206 — Pass secrets to workflow
+`GitHub Actions` · 2026-12-04
+
+```bash
+env:\n  TOKEN: ${{ secrets.GITHUB_TOKEN }}
+```
+
+> Use GitHub secrets safely in workflow environment variables.
+
+---
 ### Day 205 — Prune deleted remote branches
 `Advanced Git` · 2026-12-03
 
