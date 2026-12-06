@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-207%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-208%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 208 — Matrix builds
+`GitHub Actions` · 2026-12-06
+
+```bash
+strategy:\n  matrix:\n    node: [18, 20, 22]
+```
+
+> Run same job across multiple Node.js versions in parallel.
+
+---
 ### Day 207 — Run job only on main
 `GitHub Actions` · 2026-12-05
 
