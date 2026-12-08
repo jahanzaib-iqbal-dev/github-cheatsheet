@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-209%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-210%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 210 — Send notification on failure
+`GitHub Actions` · 2026-12-08
+
+```bash
+if: failure()
+```
+
+> Add a step with if: failure() to run only when job fails.
+
+---
 ### Day 209 — Upload build artifact
 `GitHub Actions` · 2026-12-07
 
