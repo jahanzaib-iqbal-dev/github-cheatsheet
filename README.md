@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-210%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-211%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 211 — Use git worktree for hotfixes
+`Productivity` · 2026-12-09
+
+```bash
+git worktree add ../hotfix main
+```
+
+> Fix a bug on main while continuing feature work in another folder.
+
+---
 ### Day 210 — Send notification on failure
 `GitHub Actions` · 2026-12-08
 
