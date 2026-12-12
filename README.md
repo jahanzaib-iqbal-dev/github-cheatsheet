@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-212%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-213%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 213 — Use fzf with git log
+`Productivity` · 2026-12-12
+
+```bash
+git log --oneline | fzf
+```
+
+> Fuzzy search through git history interactively.
+
+---
 ### Day 212 — Save terminal state with tmux
 `Productivity` · 2026-12-11
 
