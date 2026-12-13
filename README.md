@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-213%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-214%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 214 — Quickly switch branches with fzf
+`Productivity` · 2026-12-13
+
+```bash
+git checkout $(git branch | fzf)
+```
+
+> Use fuzzy finder to interactively choose a branch to switch to.
+
+---
 ### Day 213 — Use fzf with git log
 `Productivity` · 2026-12-12
 
