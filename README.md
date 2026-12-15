@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-215%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-216%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 216 — Undo a git push
+`Tips & Tricks` · 2026-12-15
+
+```bash
+git revert HEAD && git push
+```
+
+> Safest way to undo a pushed commit — creates a new revert commit.
+
+---
 ### Day 215 — Git stats for a file
 `Productivity` · 2026-12-14
 
