@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-216%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-217%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 217 — Move commit to correct branch
+`Tips & Tricks` · 2026-12-16
+
+```bash
+git cherry-pick abc1234 && git reset --hard HEAD~1
+```
+
+> Move a commit made on wrong branch to the right one.
+
+---
 ### Day 216 — Undo a git push
 `Tips & Tricks` · 2026-12-15
 
