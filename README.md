@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-217%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-218%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 218 — See diff of specific file
+`Tips & Tricks` · 2026-12-16
+
+```bash
+git diff main -- src/App.tsx
+```
+
+> Compare a single file between current branch and main.
+
+---
 ### Day 217 — Move commit to correct branch
 `Tips & Tricks` · 2026-12-16
 
