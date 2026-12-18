@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-219%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-220%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 220 — Find deleted file in history
+`Tips & Tricks` · 2026-12-18
+
+```bash
+git log --all --full-history -- path/to/file.js
+```
+
+> Locate a file that was deleted and find its last commit.
+
+---
 ### Day 219 — List commits touching a file
 `Tips & Tricks` · 2026-12-17
 
