@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-220%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-221%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 221 — Run pre-commit check
+`Node.js + Git` · 2026-12-19
+
+```bash
+npx husky add .husky/pre-commit "npm test"
+```
+
+> Block commits if tests fail using a husky pre-commit hook.
+
+---
 ### Day 220 — Find deleted file in history
 `Tips & Tricks` · 2026-12-18
 
