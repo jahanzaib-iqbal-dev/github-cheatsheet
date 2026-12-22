@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-223%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-224%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 224 — Use npm version to tag
+`Node.js + Git` · 2026-12-22
+
+```bash
+npm version patch
+```
+
+> Automatically bump version and create a git tag.
+
+---
 ### Day 223 — Ignore dist folder
 `Node.js + Git` · 2026-12-21
 
