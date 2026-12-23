@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-224%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-225%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 225 — Automate changelog
+`Node.js + Git` · 2026-12-23
+
+```bash
+npx conventional-changelog -p angular -i CHANGELOG.md -s
+```
+
+> Generate a changelog from your Conventional Commits history.
+
+---
 ### Day 224 — Use npm version to tag
 `Node.js + Git` · 2026-12-22
 
