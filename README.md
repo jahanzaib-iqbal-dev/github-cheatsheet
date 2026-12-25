@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-226%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-227%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 227 — GitHub Wiki
+`GitHub Features` · 2026-12-25
+
+```bash
+# Repo → Wiki → Create first page
+```
+
+> Add detailed documentation to your repo using the built-in Wiki.
+
+---
 ### Day 226 — GitHub Discussions
 `GitHub Features` · 2026-12-24
 
