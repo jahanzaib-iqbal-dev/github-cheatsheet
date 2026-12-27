@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-228%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-229%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 229 — PR template
+`GitHub Features` · 2026-12-27
+
+```bash
+# .github/PULL_REQUEST_TEMPLATE.md
+```
+
+> Automatically pre-fill PR descriptions with a checklist.
+
+---
 ### Day 228 — Issue templates
 `GitHub Features` · 2026-12-26
 
