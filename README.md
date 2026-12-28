@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-229%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-230%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 230 — CODEOWNERS file
+`GitHub Features` · 2026-12-28
+
+```bash
+# .github/CODEOWNERS\n# src/ @username
+```
+
+> Automatically request reviews from the right person per folder.
+
+---
 ### Day 229 — PR template
 `GitHub Features` · 2026-12-27
 
