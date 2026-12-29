@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-230%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-231%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 231 — Dependabot security alerts
+`GitHub Features` · 2026-12-29
+
+```bash
+# Repo → Settings → Security → Dependabot alerts
+```
+
+> Get automatic alerts when your dependencies have vulnerabilities.
+
+---
 ### Day 230 — CODEOWNERS file
 `GitHub Features` · 2026-12-28
 
