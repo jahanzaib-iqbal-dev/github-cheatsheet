@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-231%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-232%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 232 — Auto-merge dependabot PRs
+`GitHub Features` · 2026-12-30
+
+```bash
+# Settings → General → Auto-merge
+```
+
+> Automatically merge passing dependency update PRs.
+
+---
 ### Day 231 — Dependabot security alerts
 `GitHub Features` · 2026-12-29
 
