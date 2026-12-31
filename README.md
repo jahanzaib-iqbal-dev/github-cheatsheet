@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-232%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-233%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 233 — GitHub Sponsors
+`GitHub Features` · 2026-12-31
+
+```bash
+# Profile → Sponsors → Get started
+```
+
+> Let people support your open source work financially.
+
+---
 ### Day 232 — Auto-merge dependabot PRs
 `GitHub Features` · 2026-12-30
 
