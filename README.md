@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-233%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-234%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 234 — Add a license
+`GitHub Features` · 2027-01-01
+
+```bash
+gh api repos/owner/repo --field has_issues=true
+```
+
+> Always add a LICENSE file so people know how they can use your code.
+
+---
 ### Day 233 — GitHub Sponsors
 `GitHub Features` · 2026-12-31
 
