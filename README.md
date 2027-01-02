@@ -3,11 +3,21 @@
 > A new Git/GitHub tip added every day for 365 days.
 > Practical commands for React Native, Node.js, and web developers.
 
-![Days](https://img.shields.io/badge/tips-234%20%2F%20365-blue)
+![Days](https://img.shields.io/badge/tips-235%20%2F%20365-blue)
 
 ## Tips So Far
 
 <!-- TIPS_START -->
+### Day 235 — GitHub Insights
+`GitHub Features` · 2027-01-02
+
+```bash
+# Repo → Insights → Traffic
+```
+
+> See how many people are visiting and cloning your repository.
+
+---
 ### Day 234 — Add a license
 `GitHub Features` · 2027-01-01
 
